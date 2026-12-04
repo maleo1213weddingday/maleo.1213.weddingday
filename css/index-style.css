@@ -611,7 +611,7 @@ html {
 
 .section-area.area10 {
     position: relative;
-    background: #b49190;
+    background: #faf6ed;
     padding: 60px 0 50px 0;
     min-height: auto;
 }
@@ -913,7 +913,7 @@ html {
 
 .section-area.area10 #seat .form-control,
 .section-area.area10 #seat .form-select {
-    border-color: #fff;
+    border-color: #3e547759;
     /* margin-bottom: 10px; */
 }
 
@@ -944,7 +944,7 @@ html {
     font-size: 13px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #fff;
+    color: #3e5477;
 }
 
 /* @media (min-width: 1200px) {
@@ -979,7 +979,7 @@ html {
 .section-area.area10 .item h2 {
     font-size: 18px;
     letter-spacing: 2px;
-    color: #fff;
+    color: #3e5477;
     font-family: 'SourceHanSansSC-Light';
     font-weight: 600;
     margin-bottom: 30px;
@@ -988,7 +988,7 @@ html {
 .section-area.area10 .item p {
     font-size: 13px;
     letter-spacing: 2px;
-    color: #fff;
+    color: #3e5477;
     font-family: 'SourceHanSansSC-Light';
 }
 
