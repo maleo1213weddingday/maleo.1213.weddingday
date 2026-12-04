@@ -14,7 +14,8 @@ new Vue({
             },
             result: {
                 table: '',
-                seat: '',
+                tableName: '',
+                guests: '',
                 name: '',
                 note: ''
             }
@@ -24,7 +25,8 @@ new Vue({
         resetResult() {
             this.result = {
                 table: '',
-                seat: '',
+                tableName: '',
+                guests: '',
                 name: '',
                 note: ''
             };
@@ -43,7 +45,8 @@ new Vue({
             this.modalMessage = '';
             this.result = {
                 table: data.table || '',
-                seat: data.seat || '',
+                tableName: data.tableName || '',
+                guests: data.guests || '',
                 name: data.name || '',
                 note: data.note || ''
             };

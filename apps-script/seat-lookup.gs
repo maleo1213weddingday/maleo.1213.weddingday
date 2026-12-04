@@ -2,7 +2,7 @@
  * 座位查詢 API(Google Apps Script,綁定在座位試算表)
  *
  * 試算表第一個工作表,第 1 列為標題,依標題名稱讀取:
- *   姓名、桌號(必要);座位、備註(選填)
+ *   姓名、桌號(必要);桌名、賓客人數、備註(選填)
  * 親友可另列一筆,姓名填「男方大舅公」「女方大舅公」這類稱呼。
  *
  * 部署:
@@ -51,7 +51,8 @@ function lookup_(name) {
   var head = rows[0].map(normalize_);
   var cName = head.indexOf('姓名');
   var cTable = head.indexOf('桌號');
-  var cSeat = head.indexOf('座位');
+  var cTableName = head.indexOf('桌名');
+  var cGuests = head.indexOf('賓客人數');
   var cNote = head.indexOf('備註');
   if (cName < 0 || cTable < 0) return { success: false, message: '系統設定錯誤' };
 
@@ -62,7 +63,8 @@ function lookup_(name) {
         data: {
           name: rows[i][cName],
           table: rows[i][cTable],
-          seat: cSeat >= 0 ? rows[i][cSeat] : '',
+          tableName: cTableName >= 0 ? rows[i][cTableName] : '',
+          guests: cGuests >= 0 ? rows[i][cGuests] : '',
           note: cNote >= 0 ? rows[i][cNote] : ''
         }
       };
